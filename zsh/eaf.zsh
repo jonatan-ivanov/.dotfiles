@@ -106,6 +106,10 @@ function tn() {
 	return "$exitCode";
 }
 
+function pidof() {
+	pgrep -x "$1"
+}
+
 function docker-rmi() {
 	if [ $# -eq 1 ]; then
 		docker rmi -f "$(docker images $1 -aq)"
