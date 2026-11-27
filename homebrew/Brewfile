@@ -57,6 +57,8 @@ brew "coreutils"
 brew "ctags"
 # Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
+# Curl build that makes HTTP requests look like they came from a real browser
+brew "curl-impersonate"
 # Tool to perform numerical, textual & statistical operations
 brew "datamash"
 # Tool for testing and debugging Dependabot update jobs
@@ -197,8 +199,6 @@ brew "ossp-uuid"
 brew "p7zip"
 # Simplistic interactive filtering tool
 brew "peco"
-# Display the PID number for a given process name
-brew "pidof"
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
 # Wrapper to colorize and simplify ping's output
@@ -213,6 +213,8 @@ brew "python@3.9"
 brew "qrencode"
 # Cross-platform application and UI framework
 brew "qt"
+# Codeplug programming tool for DMR radios
+brew "qdmr"
 # File browser
 brew "ranger"
 # Search tool like grep and The Silver Searcher
@@ -272,8 +274,6 @@ cask "calibre"
 cask "chirp"
 # Server and cloud storage browser
 cask "cyberduck"
-# Visually compare and merge files
-cask "diffmerge"
 # Voice and text chat software
 cask "discord"
 # App to build and share containerised applications and microservices
@@ -327,8 +327,6 @@ cask "logi-options+"
 cask "logitune"
 # Clipboard manager
 cask "maccy"
-# Open-source Markdown editor
-cask "macdown"
 # Extensible two-pane file manager
 cask "marta"
 # Meetings in your menu bar
@@ -351,8 +349,6 @@ cask "pika"
 cask "portkiller"
 # Collaboration platform for API development
 cask "postman"
-# Archive manager for data compression and backups
-cask "rar"
 # Imaging utility to install operating systems to a microSD card
 cask "raspberry-pi-imager"
 # Move and resize windows using keyboard shortcuts or snap areas
@@ -371,8 +367,6 @@ cask "spotify"
 cask "stats"
 # Tool to render realistic skies in real time on the screen
 cask "stellarium"
-# Break time reminder app
-cask "stretchly"
 # JDK from the Eclipse Foundation (Adoptium)
 cask "temurin"
 # Tescontainers desktop application for local testing and development
